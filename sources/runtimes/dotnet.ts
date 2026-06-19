@@ -6,7 +6,7 @@ import { executeSubprocess } from "../tools/subprocess.ts";
 
 const currentDirectory = dirname(fileURLToPath(import.meta.url));
 const DOTNET_DIRECTORY = resolve(currentDirectory, "../../runtimes/dotnet");
-const DOTNET_BINARY = resolve(DOTNET_DIRECTORY, "bin/Release/net10.0/http-request-mcp-server");
+const DOTNET_BINARY = resolve(DOTNET_DIRECTORY, "bin/Release/net10.0/http-request-mcp");
 
 export class DotnetHTTPRuntime implements RuntimeHandler {
   async execute(request: HTTPRequest): Promise<HTTPResponse> {

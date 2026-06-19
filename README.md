@@ -1,4 +1,4 @@
-# http-request-mcp-server
+# http-request-mcp
 
 HTTP 요청을 다양한 런타임/라이브러리로 실행하는 MCP (Model Context Protocol) 서버.
 

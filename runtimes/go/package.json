@@ -1,5 +1,5 @@
 {
-  "name": "@http-request-mcp-server/go-http",
+  "name": "@http-request-mcp/go-http",
   "version": "1.0.0",
   "private": true,
   "scripts": {

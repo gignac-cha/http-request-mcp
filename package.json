@@ -1,11 +1,11 @@
 {
-  "name": "http-request-mcp-server",
+  "name": "http-request-mcp",
   "version": "1.0.0",
   "description": "MCP server for HTTP requests across multiple runtimes (Node.js fetch, curl, Python requests, Go net/http, Rust reqwest, .NET HttpClient)",
   "type": "module",
   "main": "sources/server.ts",
   "bin": {
-    "http-request-mcp-server": "sources/server.ts"
+    "http-request-mcp": "sources/server.ts"
   },
   "scripts": {
     "build:runtimes": "cd runtimes/go && go build -o go_http_client . && cd ../rust && cargo build --release && cd ../dotnet && dotnet build -c Release -v quiet",
@@ -18,12 +18,12 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/gignac-cha/http-request-mcp-server.git"
+    "url": "https://github.com/gignac-cha/http-request-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/gignac-cha/http-request-mcp-server/issues"
+    "url": "https://github.com/gignac-cha/http-request-mcp/issues"
   },
-  "homepage": "https://github.com/gignac-cha/http-request-mcp-server#readme",
+  "homepage": "https://github.com/gignac-cha/http-request-mcp#readme",
   "os": ["darwin", "linux"],
   "engines": {
     "node": ">=25"
@@ -38,7 +38,7 @@
     "runtimes/rust/Cargo.toml",
     "runtimes/rust/Cargo.lock",
     "runtimes/dotnet/Program.cs",
-    "runtimes/dotnet/http-request-mcp-server.csproj",
+    "runtimes/dotnet/http-request-mcp.csproj",
     "README.md",
     "LICENSE"
   ],

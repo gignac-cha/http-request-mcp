@@ -59,7 +59,7 @@ export async function detectRuntimes(): Promise<RuntimeAvailability> {
   }
 
   if (await commandExists("cargo")) {
-    const rustBinary = resolve(projectRoot, "runtimes/rust/target/release/http-request-mcp-server");
+    const rustBinary = resolve(projectRoot, "runtimes/rust/target/release/http-request-mcp");
     const rustSource = resolve(projectRoot, "runtimes/rust/src/main.rs");
     if (existsSync(rustBinary) || existsSync(rustSource)) {
       availability.rust_reqwest = true;
@@ -67,7 +67,7 @@ export async function detectRuntimes(): Promise<RuntimeAvailability> {
   }
 
   if (await commandExists("dotnet")) {
-    const dotnetProject = resolve(projectRoot, "runtimes/dotnet/http-request-mcp-server.csproj");
+    const dotnetProject = resolve(projectRoot, "runtimes/dotnet/http-request-mcp.csproj");
     if (existsSync(dotnetProject)) {
       availability.dotnet_http = true;
     }

@@ -1,5 +1,5 @@
 {
-  "name": "@http-request-mcp-server/python-requests",
+  "name": "@http-request-mcp/python-requests",
   "version": "1.0.0",
   "private": true,
   "scripts": {

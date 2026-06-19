@@ -6,7 +6,7 @@ import { executeSubprocess } from "../tools/subprocess.ts";
 
 const currentDirectory = dirname(fileURLToPath(import.meta.url));
 const RUST_DIRECTORY = resolve(currentDirectory, "../../runtimes/rust");
-const RUST_BINARY = resolve(RUST_DIRECTORY, "target/release/http-request-mcp-server");
+const RUST_BINARY = resolve(RUST_DIRECTORY, "target/release/http-request-mcp");
 
 export class ReqwestRuntime implements RuntimeHandler {
   async execute(request: HTTPRequest): Promise<HTTPResponse> {

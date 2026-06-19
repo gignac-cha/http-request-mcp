@@ -1,5 +1,5 @@
 {
-  "name": "@http-request-mcp-server/rust-reqwest",
+  "name": "@http-request-mcp/rust-reqwest",
   "version": "1.0.0",
   "private": true,
   "scripts": {

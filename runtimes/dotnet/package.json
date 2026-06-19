@@ -1,5 +1,5 @@
 {
-  "name": "@http-request-mcp-server/dotnet-http",
+  "name": "@http-request-mcp/dotnet-http",
   "version": "1.0.0",
   "private": true,
   "scripts": {
