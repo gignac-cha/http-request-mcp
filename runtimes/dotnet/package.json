@@ -1,0 +1,8 @@
+{
+  "name": "@http-request-mcp-server/dotnet-http",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preinstall": "which dotnet > /dev/null 2>&1 && dotnet build -c Release -v quiet || echo 'dotnet not found, skipping'"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "name": "http-request-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for HTTP requests across multiple runtimes (Node.js fetch, curl, Python requests, Go net/http, Rust reqwest, .NET HttpClient)",
+  "type": "module",
+  "main": "sources/server.ts",
+  "bin": {
+    "http-request-mcp-server": "sources/server.ts"
+  },
+  "scripts": {
+    "build:runtimes": "cd runtimes/go && go build -o go_http_client . && cd ../rust && cargo build --release && cd ../dotnet && dotnet build -c Release -v quiet",
+    "test": "node --test sources/**/*.test.ts",
+    "test:integration": "pnpm build:runtimes && node --test tests/integrations/*.test.ts",
+    "test:all": "pnpm build:runtimes && node --test sources/**/*.test.ts tests/integrations/*.test.ts"
+  },
+  "keywords": ["mcp", "http", "fetch", "curl", "requests", "model-context-protocol"],
+  "author": "gignac-cha",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gignac-cha/http-request-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gignac-cha/http-request-mcp-server/issues"
+  },
+  "homepage": "https://github.com/gignac-cha/http-request-mcp-server#readme",
+  "os": ["darwin", "linux"],
+  "engines": {
+    "node": ">=25"
+  },
+  "files": [
+    "sources/",
+    "runtimes/python/http_client.py",
+    "runtimes/python/requirements.txt",
+    "runtimes/go/main.go",
+    "runtimes/go/go.mod",
+    "runtimes/rust/src/",
+    "runtimes/rust/Cargo.toml",
+    "runtimes/rust/Cargo.lock",
+    "runtimes/dotnet/Program.cs",
+    "runtimes/dotnet/http-request-mcp-server.csproj",
+    "README.md",
+    "LICENSE"
+  ],
+  "packageManager": "pnpm@10.32.1",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2"
+  }
+}

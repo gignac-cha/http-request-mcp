@@ -1,0 +1,8 @@
+{
+  "name": "@http-request-mcp-server/go-http",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "preinstall": "which go > /dev/null 2>&1 && go build -o go_http_client . || echo 'go not found, skipping'"
+  }
+}

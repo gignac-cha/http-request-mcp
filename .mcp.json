@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "http-request": {
+      "command": "node",
+      "args": ["./sources/server.ts"]
+    }
+  }
+}

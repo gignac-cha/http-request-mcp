@@ -1,0 +1,169 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Alice Kim",
+      "email": "alice@example.com",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Bob Park",
+      "email": "bob@example.com",
+      "role": "editor"
+    },
+    {
+      "id": "3",
+      "name": "Charlie Lee",
+      "email": "charlie@example.com",
+      "role": "viewer"
+    },
+    {
+      "id": "4",
+      "name": "Diana Choi",
+      "email": "diana@example.com",
+      "role": "editor"
+    },
+    {
+      "id": "5",
+      "name": "Edward Jung",
+      "email": "edward@example.com",
+      "role": "viewer"
+    },
+    {
+      "id": "7",
+      "name": "Go User",
+      "email": "go@example.com",
+      "role": "viewer"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "userId": "1",
+      "title": "Getting Started with MCP",
+      "body": "Model Context Protocol is an open standard for connecting LLMs to external tools.",
+      "tags": [
+        "mcp",
+        "ai"
+      ],
+      "createdAt": "2026-03-15T09:00:00Z"
+    },
+    {
+      "id": "2",
+      "userId": "2",
+      "title": "HTTP Methods Explained",
+      "body": "GET retrieves data, POST creates, PUT replaces, PATCH updates, DELETE removes.",
+      "tags": [
+        "http",
+        "web"
+      ],
+      "createdAt": "2026-03-20T14:30:00Z"
+    },
+    {
+      "id": "3",
+      "userId": "1",
+      "title": "Node.js Fetch API",
+      "body": "The Fetch API is now natively available in Node.js without any polyfills.",
+      "tags": [
+        "nodejs",
+        "fetch"
+      ],
+      "createdAt": "2026-04-01T10:00:00Z"
+    },
+    {
+      "id": "4",
+      "userId": "3",
+      "title": "Rust for Backend Development",
+      "body": "Rust offers memory safety and high performance for building reliable backend services.",
+      "tags": [
+        "rust",
+        "backend"
+      ],
+      "createdAt": "2026-04-05T16:45:00Z"
+    },
+    {
+      "id": "5",
+      "userId": "4",
+      "title": "Python Requests Library",
+      "body": "The requests library is the de facto standard for HTTP in Python.",
+      "tags": [
+        "python",
+        "http"
+      ],
+      "createdAt": "2026-04-08T08:20:00Z"
+    },
+    {
+      "id": "6",
+      "userId": "2",
+      "title": "Python Test",
+      "body": "Posted via requests",
+      "tags": [
+        "test"
+      ],
+      "createdAt": "2026-04-09T12:00:00Z"
+    },
+    {
+      "id": "7",
+      "userId": "1",
+      "title": "Dotnet Test",
+      "body": "Posted via HttpClient",
+      "tags": [
+        "dotnet"
+      ],
+      "createdAt": "2026-04-09T13:00:00Z"
+    }
+  ],
+  "comments": [
+    {
+      "id": "1",
+      "postId": "1",
+      "userId": "2",
+      "body": "Great introduction!",
+      "createdAt": "2026-03-15T12:00:00Z"
+    },
+    {
+      "id": "2",
+      "postId": "1",
+      "userId": "3",
+      "body": "Very helpful, thanks.",
+      "createdAt": "2026-03-16T09:30:00Z"
+    },
+    {
+      "id": "3",
+      "postId": "2",
+      "userId": "1",
+      "body": "Nice summary of HTTP methods.",
+      "createdAt": "2026-03-21T11:00:00Z"
+    },
+    {
+      "id": "4",
+      "postId": "3",
+      "userId": "4",
+      "body": "Finally no more node-fetch!",
+      "createdAt": "2026-04-02T13:15:00Z"
+    },
+    {
+      "id": "5",
+      "postId": "5",
+      "userId": "1",
+      "body": "requests is so convenient.",
+      "createdAt": "2026-04-08T10:00:00Z"
+    },
+    {
+      "id": "6",
+      "postId": "2",
+      "userId": "5",
+      "body": "curl works!",
+      "createdAt": "2026-04-09T12:00:00Z"
+    },
+    {
+      "id": "7",
+      "postId": "4",
+      "userId": "2",
+      "body": "Rust reqwest works!",
+      "createdAt": "2026-04-09T12:30:00Z"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
